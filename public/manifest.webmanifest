@@ -1,0 +1,16 @@
+{
+  "name": "Happy Roomie",
+  "short_name": "Happy Roomie",
+  "description": "Divide las tareas del depto y construye tu reputación como roomie.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#ff6b4a",
+  "orientation": "portrait",
+  "lang": "es",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
