@@ -57,8 +57,8 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
-    if (session === null) router.replace("/login");
-  }, [session, router]);
+    if (session === null) router.replace(pathname === "/" ? "/inicio" : "/login");
+  }, [session, router, pathname]);
 
   const uid = session?.user.id;
 
